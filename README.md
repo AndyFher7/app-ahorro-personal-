@@ -1,3 +1,10 @@
+app-ahorro-personal/
+│
+├── README.md
+├── index.html
+├── styles.css
+├── script.js
+└── config.json
 # App de Ahorro Personal
 
 Aplicación sencilla para gestionar ingresos usando la regla 50/30/20.
